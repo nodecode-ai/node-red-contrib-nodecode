@@ -1,0 +1,60 @@
+<script type="text/javascript">
+  RED.nodes.registerType('nodecode', {
+    category: 'function',
+    color: '#a6bbcf',
+    defaults: {
+      name: { value: '' },
+      baseUrl: { value: 'https://api.nodecode.ai/v1' },
+      model: { value: 'nodecode-cyber-v1' },
+      systemPrompt: { value: '' }
+    },
+    credentials: {
+      apiKey: { type: 'text' }
+    },
+    inputs: 1,
+    outputs: 1,
+    icon: 'file:nodecode.svg',
+    label: function () {
+      return this.name || 'nodecode';
+    }
+  });
+</script>
+
+<script type="text/html" data-template-name="nodecode">
+  <div class="form-row">
+    <label for="node-input-name">Name</label>
+    <input type="text" id="node-input-name" placeholder="Nodecode">
+  </div>
+  <div class="form-row">
+    <label for="node-input-apiKey">API key</label>
+    <input type="password" id="node-input-apiKey" placeholder="sk-nc-...">
+  </div>
+  <div class="form-row">
+    <label for="node-input-baseUrl">Base URL</label>
+    <input type="text" id="node-input-baseUrl" placeholder="https://api.nodecode.ai/v1">
+  </div>
+  <div class="form-row">
+    <label for="node-input-model">Model</label>
+    <input type="text" id="node-input-model" placeholder="nodecode-cyber-v1">
+  </div>
+  <div class="form-row">
+    <label for="node-input-systemPrompt">System prompt</label>
+    <input type="text" id="node-input-systemPrompt">
+  </div>
+</script>
+
+<script type="text/html" data-help-name="nodecode">
+  <p>Send a prompt to <a href="https://nodecode.ai" target="_blank">Nodecode Cyber v1</a> and puts the completion in <code>msg.payload</code>.</p>
+  <h3>Inputs</h3>
+  <dl class="message-properties">
+    <dt>payload <span class="property-type">string | object</span></dt>
+    <dd>The prompt.</dd>
+  </dl>
+  <h3>Outputs</h3>
+  <dl class="message-properties">
+    <dt>payload <span class="property-type">string</span></dt>
+    <dd>The assistant message content.</dd>
+  </dl>
+  <h3>Details</h3>
+  <p>Get an API key at <a href="https://nodecode.ai/account/keys" target="_blank">nodecode.ai/account/keys</a>.</p>
+</script>

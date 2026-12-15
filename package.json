@@ -1,0 +1,47 @@
+{
+  "name": "node-red-contrib-nodecode",
+  "version": "0.1.0",
+  "description": "Node-RED node for Nodecode Cyber v1 (abliterated DeepSeek V4.1 Flash, memory-only ZDR)",
+  "license": "MIT",
+  "homepage": "https://nodecode.ai",
+  "keywords": [
+    "node-red",
+    "node-red-contrib",
+    "nodecode",
+    "cyber-v1",
+    "deepseek",
+    "llm",
+    "ai",
+    "zero-data-retention"
+  ],
+  "author": {
+    "name": "Foresight Labs",
+    "email": "hi@nodecode.ai",
+    "url": "https://nodecode.ai"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodecode-ai/node-red-contrib-nodecode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nodecode-ai/node-red-contrib-nodecode/issues"
+  },
+  "files": [
+    "nodecode.js",
+    "nodecode.html",
+    "nodecode.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  },
+  "node-red": {
+    "nodes": {
+      "nodecode": "nodecode.js"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
